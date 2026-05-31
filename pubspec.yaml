@@ -1,0 +1,70 @@
+name: meal_monkey_food_delivery
+description: A Flutter food delivery app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  provider: ^6.0.5
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/1.png
+    - assets/2.png
+    - assets/3.png
+    - assets/4.png
+    - assets/5.png
+    - assets/beverages.png
+    - assets/breakfast.png
+    - assets/burger.png
+    - assets/Chinese.png
+    - assets/cash.png
+    - assets/dessert1.png
+    - assets/dessert2.png
+    - assets/dessert3.png
+    - assets/dessert4.png
+    - assets/desserts.png
+    - assets/facebook-letter-logo.png
+    - assets/food.png
+    - assets/google-plus-logo.png
+    - assets/home.png
+    - assets/indian.png
+    - assets/italian.png
+    - assets/map.png
+    - assets/menu.png
+    - assets/monkeyface.png
+    - assets/more.png
+    - assets/most_popular1.png
+    - assets/most_popular2.png
+    - assets/objects.png
+    - assets/offer1.png
+    - assets/offer2.png
+    - assets/offer3.png
+    - assets/offers.png
+    - assets/onboarding1.png
+    - assets/onboarding2.png
+    - assets/onboarding3.png
+    - assets/pastries.png
+    - assets/paypal.png
+    - assets/pizza.png
+    - assets/profile.png
+    - assets/profilepic.png
+    - assets/promotions.png
+    - assets/recent_item1.png
+    - assets/recent_item2.png
+    - assets/recent_item3.png
+    - assets/srilankan.png
+    - assets/visacard.png
